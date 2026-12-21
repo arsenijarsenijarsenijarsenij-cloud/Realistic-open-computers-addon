@@ -1,0 +1,11 @@
+[
+{
+  "modid": "zlep",
+  "name": "Realistic OpenComputers Addon",
+  "description": "Удаляет старые компьютерные блоки и компоненты ОС. Добавляет более реалистичные ПК.",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "authorList": ["Arseniy"],
+  "dependencies": ["opencomputers"]
+}
+]
