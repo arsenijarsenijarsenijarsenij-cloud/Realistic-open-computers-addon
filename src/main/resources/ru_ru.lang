@@ -1,0 +1,30 @@
+item.hdd_64gb.name=Жёсткий диск 6.4 ГБ
+item.hdd_250gb.name=Жёсткий диск 250 ГБ
+item.hdd_1tb.name=Жёсткий диск 1 ТБ
+item.ssd_4tb.name=SSD накопитель 4 ТБ
+item.m2_16tb.name=NVMe M.2 накопитель 16 ТБ
+item.m2_128tb.name=NVMe M.2 накопитель 128 ТБ
+
+item.tnt_32.name=Видеокарта RIVA TNT2 32 МБ
+item.videocard.name=Видеокарта GeForce 2 Ultra
+item.gtx_1080.name=Видеокарта GTX 1080
+item.gtx_2080ti.name=Видеокарта GTX 2080 Ti
+item.rtx_2080ti.name=Видеокарта RTX 2080 Ti
+item.rtx_9181.name=Видеокарта RTX 9181 Ti
+
+item.motherboard_1.name=Бюджетная материнская плата
+item.tvmotherboard.name=Материнская плата микро-ПК (ТВ)
+item.asus_1processor.name=Материнская плата ASUS (1 CPU)
+item.asus_2processors.name=Материнская плата ASUS (2 CPU)
+item.max.name=Материнская плата «Особенная»
+
+item.case_1.name=Корпус ПК (Уровень 1)
+item.case_2.name=Корпус ПК (Уровень 2)
+item.case_3.name=Корпус ПК (Уровень 3)
+item.case_4.name=Серверный корпус ПК (Уровень 4)
+item.computercase_1.name=Корпус микро-ПК для телевизора
+item.notworkingtv.name=Сломанный телевизор
+item.workingtv.name=Рабочий телевизор (120p)
+item.180p_monitor.name=Монитор 180p
+item.monitor_1080p.name=Монитор 1080p
+item.4k_monitor.name=Монитор 4K
