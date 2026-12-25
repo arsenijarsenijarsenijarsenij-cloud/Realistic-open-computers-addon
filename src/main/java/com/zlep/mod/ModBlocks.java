@@ -10,6 +10,9 @@ import net.minecraftforge.client.model.ModelLoader;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -22,7 +25,19 @@ public class ModBlocks {
     public static Block BLOCK_180P_MONITOR, BLOCK_MONITOR_1080P, BLOCK_4K_MONITOR;
     public static Block BLOCK_OFFICESET, BLOCK_OFFICESET_1, BLOCK_OFFICESET_2;
 
-    public static void init() {
+    private static Block createBlock(String name) {
+        Block block = new Block(Material.IRON)
+            .setRegistryName(ZlepMod.MODID, name)
+            .setUnlocalizedName(ZlepMod.MODID + "." + name)
+            .setCreativeTab(ZlepMod.ZLEP_TAB)
+            .setHardness(3.0F);
+        BLOCKS.add(block);
+        ModItems.ITEMS.add(new ItemBlock(block).setRegistryName(block.getRegistryName()));
+        return block;
+    }
+
+    @SubscribeEvent
+    public static void registerBlocks(RegistryEvent.Register<Block> event) {
         BLOCK_CASE_1 = createBlock("block_case_1");
         BLOCK_CASE_2 = createBlock("block_case_2");
         BLOCK_CASE_3 = createBlock("block_case_3");
@@ -36,24 +51,17 @@ public class ModBlocks {
         BLOCK_OFFICESET = createBlock("block_officeset");
         BLOCK_OFFICESET_1 = createBlock("block_officeset_1");
         BLOCK_OFFICESET_2 = createBlock("block_officeset_2");
-    }
 
-    private static Block createBlock(String name) {
-        Block block = new Block(Material.IRON).setRegistryName(name).setUnlocalizedName(name).setCreativeTab(ZlepMod.ZLEP_TAB).setHardness(3.0F);
-        BLOCKS.add(block);
-        ModItems.ITEMS.add(new ItemBlock(block).setRegistryName(block.getRegistryName()));
-        return block;
-    }
-
-    @SubscribeEvent
-    public static void registerBlocks(RegistryEvent.Register<Block> event) {
         event.getRegistry().registerAll(BLOCKS.toArray(new Block[0]));
     }
 
     @SubscribeEvent
+    @SideOnly(Side.CLIENT)
     public static void registerBlockRenders(ModelRegistryEvent event) {
         for (Block block : BLOCKS) {
-            ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(block), 0, new ModelResourceLocation(block.getRegistryName(), "inventory"));
+            ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(block), 0,
+                new ModelResourceLocation(block.getRegistryName(), "inventory"));
         }
     }
 }
+
