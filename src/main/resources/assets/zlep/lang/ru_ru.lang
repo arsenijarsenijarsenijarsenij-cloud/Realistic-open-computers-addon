@@ -56,3 +56,17 @@ item.4k_monitor.name=Монитор 4K
 item.officeset.name=Офисный набор
 item.officeset_1.name=Офисный набор (Часть 1)
 item.officeset_2.name=Офисный набор (Часть 2)
+
+tile.block_case_1.name=Системный блок (Уровень 1)
+tile.block_case_2.name=Системный блок (Уровень 2)
+tile.block_case_3.name=Системный блок (Уровень 3)
+tile.block_case_4.name=Серверный корпус RAID (Уровень 4)
+tile.block_computercase_1.name=Микро-ПК для телевизора
+tile.block_notworkingtv.name=Сломанный телевизор (блок)
+tile.block_workingtv.name=Рабочий телевизор 120p (блок)
+tile.block_180p_monitor.name=Монитор 180p (блок)
+tile.block_monitor_1080p.name=Монитор 1080p (блок)
+tile.block_4k_monitor.name=Монитор 4K (блок)
+tile.block_officeset.name=Офисный комплект (блок)
+tile.block_officeset_1.name=Офисный комплект 1 (блок)
+tile.block_officeset_2.name=Офисный комплект 2 (блок)
