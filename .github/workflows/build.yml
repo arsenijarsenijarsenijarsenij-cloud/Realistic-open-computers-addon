@@ -12,14 +12,34 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.5.1'
-      - name: Generate Item Models
+      - name: Generate Models
         run: |
-          mkdir -p src/main/resources/assets/zlep/models/item
-          for f in src/main/resources/assets/zlep/textures/items/*.png; do
+          BASE="src/main/resources/assets/zlep"
+          mkdir -p "$BASE/models/item" "$BASE/models/block" "$BASE/blockstates"
+          for f in "$BASE/textures/items"/*.png; do
             [ -f "$f" ] || continue
-            name=$(basename "$f" .png)
-            printf '{"parent":"item/generated","textures":{"layer0":"zlep:items/%s"}}\n' "$name" > "src/main/resources/assets/zlep/models/item/$name.json"
+            n=$(basename "$f" .png)
+            printf '{"parent":"item/generated","textures":{"layer0":"zlep:items/%s"}}\n' "$n" > "$BASE/models/item/$n.json"
           done
+          printf '{"parent":"item/generated","textures":{"layer0":"zlep:blocks/officeset1_front"}}\n' > "$BASE/models/item/officeset.json"
+          mk_block() {
+            printf '{"variants":{"normal":{"model":"zlep:%s"}}}\n' "$1" > "$BASE/blockstates/$1.json"
+            printf '{"parent":"block/cube","textures":{"particle":"zlep:blocks/%s","up":"zlep:blocks/%s","down":"zlep:blocks/%s","north":"zlep:blocks/%s","south":"zlep:blocks/%s","east":"zlep:blocks/%s","west":"zlep:blocks/%s"}}\n' "$2" "$4" "$4" "$2" "$3" "$4" "$4" > "$BASE/models/block/$1.json"
+            printf '{"parent":"zlep:block/%s"}\n' "$1" > "$BASE/models/item/$1.json"
+          }
+          mk_block block_case_1 pc1_front pc1_side pc1_side
+          mk_block block_case_2 pc2_front pc2_back pc2_side
+          mk_block block_case_3 pc3_front pc3_back pc3_side
+          mk_block block_case_4 pc4_front pc4_back pc4_side
+          mk_block block_computercase_1 pc5_front pc5_back pc5_side
+          mk_block block_officeset officeset1_front officeset1_side officeset1_keyboard
+          mk_block block_officeset_1 officeset1_front officeset1_side officeset1_keyboard
+          mk_block block_officeset_2 officeset23_front officeset23_side officeset23_keyboard
+          mk_block block_notworkingtv pc1_front pc1_side pc1_side
+          mk_block block_workingtv pc2_front pc2_back pc2_side
+          mk_block block_180p_monitor pc3_front pc3_back pc3_side
+          mk_block block_monitor_1080p pc4_front pc4_back pc4_side
+          mk_block block_4k_monitor pc5_front pc5_back pc5_side
       - name: Build JAR
         run: gradle build
       - name: Upload JAR
