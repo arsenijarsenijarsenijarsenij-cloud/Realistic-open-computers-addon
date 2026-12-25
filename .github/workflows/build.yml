@@ -11,20 +11,18 @@ jobs:
           distribution: 'temurin'
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '4.10.3'
+          gradle-version: '7.5.1'
       - name: Generate Item Models
         run: |
           mkdir -p src/main/resources/assets/zlep/models/item
           for f in src/main/resources/assets/zlep/textures/items/*.png; do
+            [ -f "$f" ] || continue
             name=$(basename "$f" .png)
             printf '{"parent":"item/generated","textures":{"layer0":"zlep:items/%s"}}\n' "$name" > "src/main/resources/assets/zlep/models/item/$name.json"
           done
-
       - name: Build JAR
         run: gradle build
-
       - name: Upload JAR
-        
         uses: actions/upload-artifact@v4
         with:
           name: zlep-mod-jar
