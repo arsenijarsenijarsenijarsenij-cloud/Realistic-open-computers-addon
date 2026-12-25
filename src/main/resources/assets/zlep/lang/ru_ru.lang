@@ -1,3 +1,28 @@
+itemGroup.zlep_tab=ЗЭЛЭП: Оборудование и лицензии
+
+item.license_car.name=Лицензия на автоперевозки
+item.license_train.name=Лицензия на железнодорожные перевозки
+item.license_plane.name=Лицензия на авиаперевозки
+item.license_logistic.name=Лицензия на логистическую компанию
+item.license_industry.name=Лицензия на промышленность
+item.license_mining.name=Лицензия на добычу ископаемых
+item.license_ecology.name=Экологическая лицензия
+item.license_programming.name=Лицензия на программирование
+
+item.intel_celeron_300a.name=Процессор Intel Celeron 300A
+item.amd_sempron_3300.name=Процессор AMD Sempron 3300+
+item.intel_xeon_x5680.name=Процессор Intel Xeon X5680
+item.amd_a10_6800k.name=Процессор AMD A10-6800K
+item.intel_xeon_platinum_8160.name=Процессор Intel Xeon Platinum 8160
+item.amd_ryzen_treadripper_7980x.name=Процессор AMD Ryzen Threadripper 7980X
+
+item.ram_32mb.name=Оперативная память 32 МБ
+item.ram_512mb.name=Оперативная память 512 МБ
+item.ram_8gb.name=Оперативная память 8 ГБ
+item.ram_128gb.name=Оперативная память 128 ГБ
+item.ram_256gb.name=Оперативная память 256 ГБ
+item.ram_1tb.name=Оперативная память 1 ТБ
+
 item.hdd_64gb.name=Жёсткий диск 6.4 ГБ
 item.hdd_250gb.name=Жёсткий диск 250 ГБ
 item.hdd_1tb.name=Жёсткий диск 1 ТБ
