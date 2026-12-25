@@ -1,12 +1,13 @@
 itemGroup.zlep_tab=ЗЭЛЭП: Оборудование и лицензии
 
+item.license_car.name=Лицензия на автоперевозки
 item.license_train.name=Лицензия на железнодорожные перевозки
-item.license_auto.name=Лицензия на автоперевозки
-item.license_factory.name=Лицензия на промышленность
-item.license_eco.name=Экологическая лицензия
-item.license_pc.name=Лицензия на электронику и ПК
-item.license_build.name=Лицензия на строительство
-item.license_air.name=Лицензия на авиаперевозки
+item.license_plane.name=Лицензия на авиаперевозки
+item.license_logistic.name=Лицензия на логистическую компанию
+item.license_industry.name=Лицензия на промышленность
+item.license_mining.name=Лицензия на добычу ископаемых
+item.license_ecology.name=Экологическая лицензия
+item.license_programming.name=Лицензия на программирование
 
 item.intel_celeron_300a.name=Процессор Intel Celeron 300A
 item.amd_sempron_3300.name=Процессор AMD Sempron 3300+
