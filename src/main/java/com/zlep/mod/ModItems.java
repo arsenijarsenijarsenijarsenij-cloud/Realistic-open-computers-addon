@@ -7,6 +7,9 @@ import net.minecraftforge.client.model.ModelLoader;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -28,7 +31,7 @@ public class ModItems {
     public static Item CASE_1, CASE_2, CASE_3, CASE_4, COMPUTERCASE_1;
     public static Item NOTWORKINGTV, WORKINGTV, MONITOR_180P, MONITOR_1080P, MONITOR_4K, OFFICESET;
 
-    public static void init() {
+        private static void init() {
         LICENSE_CAR = createItem("license_car");
         LICENSE_TRAIN = createItem("license_train");
         LICENSE_PLANE = createItem("license_plane");
@@ -37,7 +40,7 @@ public class ModItems {
         LICENSE_MINING = createItem("license_mining");
         LICENSE_ECOLOGY = createItem("license_ecology");
         LICENSE_PROGRAMMING = createItem("license_programming");
-        
+
         INTEL_CELERON_300A = createItem("intel_celeron_300a");
         AMD_SEMPRON_3300 = createItem("amd_sempron_3300");
         INTEL_XEON_X5680 = createItem("intel_xeon_x5680");
@@ -86,20 +89,26 @@ public class ModItems {
     }
 
     private static Item createItem(String name) {
-        Item item = new Item().setRegistryName(name).setUnlocalizedName(name).setCreativeTab(ZlepMod.ZLEP_TAB);
+        Item item = new Item()
+            .setRegistryName(ZlepMod.MODID, name)
+            .setUnlocalizedName(ZlepMod.MODID + "." + name)
+            .setCreativeTab(ZlepMod.ZLEP_TAB);
         ITEMS.add(item);
         return item;
     }
 
     @SubscribeEvent
     public static void registerItems(RegistryEvent.Register<Item> event) {
+        init();
         event.getRegistry().registerAll(ITEMS.toArray(new Item[0]));
     }
 
     @SubscribeEvent
+    @SideOnly(Side.CLIENT)
     public static void registerRenders(ModelRegistryEvent event) {
         for (Item item : ITEMS) {
-            ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
+            ModelLoader.setCustomModelResourceLocation(item, 0,
+                new ModelResourceLocation(item.getRegistryName(), "inventory"));
         }
     }
 }
