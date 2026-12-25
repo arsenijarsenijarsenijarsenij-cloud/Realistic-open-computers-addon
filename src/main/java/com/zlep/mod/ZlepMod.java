@@ -3,10 +3,8 @@ package com.zlep.mod;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.common.Mod.EventHandler;
-import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 
-@Mod(modid = ZlepMod.MODID, name = ZlepMod.NAME, version = ZlepMod.VERSION)
+@Mod(modid = ZlepMod.MODID, name = ZlepMod.NAME, version = ZlepMod.VERSION, dependencies = "required-after:opencomputers")
 public class ZlepMod {
     public static final String MODID = "zlep";
     public static final String NAME = "Realistic OpenComputers Addon";
@@ -18,10 +16,4 @@ public class ZlepMod {
             return new ItemStack(ModItems.LICENSE_CAR);
         }
     };
-
-    @EventHandler
-    public void preInit(FMLPreInitializationEvent event) {
-        ModBlocks.init();
-        ModItems.init();
-    }
-
+}
