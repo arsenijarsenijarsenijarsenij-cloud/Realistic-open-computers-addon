@@ -21,6 +21,7 @@ public class ZlepMod {
 
     @EventHandler
     public void preInit(FMLPreInitializationEvent event) {
+        ModBlocks.init();
         ModItems.init();
     }
-}
+
