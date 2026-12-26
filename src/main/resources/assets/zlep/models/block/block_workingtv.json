@@ -1,0 +1,48 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "zlep:blocks/workingtv_front",
+    "front": "zlep:blocks/workingtv_front",
+    "side": "zlep:blocks/tv_side",
+    "back": "zlep:blocks/tv_back"
+  },
+  "elements": [
+    {
+      "name": "stand_base",
+      "from":,
+      "to":,
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" }
+      }
+    },
+    {
+      "name": "stand_neck",
+      "from":,
+      "to":,
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "name": "screen_body",
+      "from":,
+      "to":,
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#back" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" }
+      }
+    }
+  ]
+}
