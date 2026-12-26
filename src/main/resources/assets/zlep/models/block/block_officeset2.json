@@ -1,0 +1,68 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "front": "zlep:blocks/officeset23_front",
+    "side": "zlep:blocks/officeset23_side",
+    "kb": "zlep:blocks/officeset23_keyboard",
+    "particle": "zlep:blocks/officeset23_side"
+  },
+  "elements": [
+    {
+      "name": "stand_base",
+      "from": [5.5, 0, 8],
+      "to": [10.5, 0.5, 11.5],
+      "faces": {
+        "north": {"texture": "#side"}, "east": {"texture": "#side"},
+        "south": {"texture": "#side"}, "west": {"texture": "#side"},
+        "up": {"texture": "#side"}, "down": {"texture": "#side"}
+      }
+    },
+    {
+      "name": "stand_leg",
+      "from": [7.2, 0.5, 9.5],
+      "to": [8.8, 3.5, 10.5],
+      "faces": {
+        "north": {"texture": "#side"}, "east": {"texture": "#side"},
+        "south": {"texture": "#side"}, "west": {"texture": "#side"},
+        "up": {"texture": "#side"}, "down": {"texture": "#side"}
+      }
+    },
+    {
+      "name": "flat_screen",
+      "from": [ 1.5, 3, 8.5 ],
+      "to": [ 14.5, 11, 9.5 ],
+      "faces": {
+        "north": {"texture": "#front"},
+        "south": {"texture": "#side"},
+        "east": {"texture": "#side"},
+        "west": {"texture": "#side"},
+        "up": {"texture": "#side"},
+        "down": {"texture": "#side"}
+      }
+    },
+    {
+      "name": "keyboard",
+      "from": [ 2.5, 0, 2.5 ],
+      "to": [ 10.5, 0.6, 5.5 ],
+      "faces": {
+        "north": {"texture": "#side"},
+        "south": {"texture": "#side"},
+        "east": {"texture": "#side"},
+        "west": {"texture": "#side"},
+        "up": {"texture": "#kb"},
+        "down": {"texture": "#side"}
+      }
+    },
+
+    {
+      "name": "mouse",
+      "from": [11.5, 0, 2.5],
+      "to": [13.5, 0.7, 4.8],
+      "faces": {
+        "north": {"texture": "#side"}, "east": {"texture": "#side"},
+        "south": {"texture": "#side"}, "west": {"texture": "#side"},
+        "up": {"texture": "#side"}, "down": {"texture": "#side"}
+      }
+    }
+  ]
+}
