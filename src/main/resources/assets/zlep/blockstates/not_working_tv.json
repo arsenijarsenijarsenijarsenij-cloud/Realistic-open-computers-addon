@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "zlep:not_working_tv" },
+    "facing=south": { "model": "zlep:not_working_tv", "y": 180 },
+    "facing=west": { "model": "zlep:not_working_tv", "y": 270 },
+    "facing=east": { "model": "zlep:not_working_tv", "y": 90 }
+  }
+}
